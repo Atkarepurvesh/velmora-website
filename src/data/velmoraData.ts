@@ -61,7 +61,7 @@ export const SITE_CONFIG = {
   phoneDisplay: "+91 9202247126",
   phoneRaw: "919202247126",
   whatsappUrl: "https://wa.me/919202247126?text=Hello%20Velmora%2C%20I%20would%20like%20to%20book%20a%20free%20business%20consultation.",
-  email: "contact@velmora.com",
+  email: "atkarepurvesh12@gmail.com",
   officeAddress: "Corporate Business Hub, India (Verify official address & contact details before production launch)",
   crmTarget: "Syntrixa360",
 };
